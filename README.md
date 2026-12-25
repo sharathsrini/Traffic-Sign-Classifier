@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Traffic Sign Classifier: A multi-scale CNN that reads 43 kinds of German road signs"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 A car has to read road signs the way a driver does. This network looks at a 32×32 photo of a German traffic sign and says which of 43 signs it is, reaching **97.7% accuracy on the test set** it never saw during training.
 
 ### How it works
@@ -46,6 +48,10 @@ jupyter notebook Traffic_Sign_Classifier_Final.ipynb
 Download the [German Traffic Sign dataset](https://benchmark.ini.rub.de/gtsrb_news.html) pickles into a `data/` folder first. Trained for 100 epochs, batch size 128.
 
 Built during the Udacity Self-Driving Car Engineer Nanodegree.
+
+### Credits
+
+A project of Udacity's Self-Driving Car Engineer Nanodegree, which supplied the brief and the notebook's outline. The signs are the [German Traffic Sign Recognition Benchmark](https://benchmark.ini.rub.de/). Feeding all layers to the classifier follows Sermanet and LeCun, 2011.
 
 ---
 
